@@ -17,6 +17,6 @@ TheTrails is a clone of AllTrails that allow users to find details about hiking 
 **4. Review/Ratings(Day 6-8)**
 - Logged in users can leaving ratings and reviews of trails and location.
 
-**5. Search(02,21, 9-11)**
+**5. Search(Day 9-11)**
 - Users can search trails and other locations based on name or location
 - This feature will be available to all users, regardless of login status
