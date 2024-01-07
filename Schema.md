@@ -18,7 +18,6 @@
 
 ### Associations:
 - `has_many :reviews`
-- `has_many :favorites`
 
 ## Schema: Trails
 | Column Name | Data Type | Details                          |
