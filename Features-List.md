@@ -4,7 +4,7 @@ TheTrails is a clone of AllTrails that allow users to find details about hiking 
 **1. Hosting (Day1)**
 - Setting up the serving and hosting infrastructure for the application.
 
-**2. Account Creation, Login, and Demo Login (Day 2) **
+**2. Account Creation, Login, and Demo Login (Day 2)
 - Users can create a new account as well as sign in and sign out.
 - A demo login feature will allow for the navigation of the site.
 - Only certain features will be allowed without being logged in.
