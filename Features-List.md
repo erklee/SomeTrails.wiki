@@ -1,7 +1,7 @@
 # Features 
 TheTrails is a clone of AllTrails that allow users to find details about hiking trails, bike routes, and other activities. It's designed to help outdoor enthusiasts to navigate trails as well as see experiences of users for every selected trail.
 
-**1. Hosting (Day1)**
+**1. Hosting (Day1)
 - Setting up the serving and hosting infrastructure for the application.
 
 **2. Account Creation, Login, and Demo Login (Day 2)
