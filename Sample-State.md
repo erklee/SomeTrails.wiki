@@ -5,17 +5,17 @@ entities: {
         id: 1,
         name: "Sunset Trail",
         location: "Mountain View",
-        length: 5.2,
+        length: 5,
         difficulty: "Easy",
-        description: "A scenic trail suitable for all skill levels."
+        description: "A beginner-friendly trail."
       },
       2: {
         id: 2,
         name: "Canyon Ridge",
         location: "Boulder",
-        length: 7.8,
+        length: 8,
         difficulty: "Moderate",
-        description: "Challenging elevations with rewarding vistas."
+        description: "Not for the average person."
       }
     },
     users: {
@@ -36,16 +36,16 @@ entities: {
         userId: 25,
         trailId: 1,
         rating: 4,
-        comment: "Beautiful trail, great for a family hike."
+        comment: "A great trail for the family"
       }
     }
   },
   ui: {
-    loading: false,
-    modal: false
+    loading: true/false,
+    modal: true/false
   },
   errors: {
-    login: [],
+    login: ["Incorrect username/password combination"],
     reviewForm: ["Rating must be provided"]
   },
   session: {
