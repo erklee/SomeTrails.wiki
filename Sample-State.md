@@ -6,17 +6,17 @@
         "id": 1,
         "name": "Sunset Trail",
         "location": "Mountain View",
-        "length": 5.2,
+        "length": 4,
         "difficulty": "Easy",
-        "description": "A scenic trail suitable for all skill levels."
+        "description": "A beginner friendly trail."
       },
       "2": {
         "id": 2,
         "name": "Canyon Ridge",
         "location": "Boulder",
-        "length": 7.8,
+        "length": 8,
         "difficulty": "Moderate",
-        "description": "Challenging elevations with rewarding vistas."
+        "description": "Challenging for the average person."
       }
     },
     "users": {
@@ -28,7 +28,7 @@
       "25": {
         "id": 25,
         "username": "nature_lover",
-        "imgUrl": "https://example.com/user25.jpg"
+        "imgUrl": "https://something.com/user25.jpg"
       }
     },
     "reviews": {
@@ -37,7 +37,7 @@
         "userId": 25,
         "trailId": 1,
         "rating": 4,
-        "comment": "Beautiful trail, great for a family hike."
+        "comment": "A scenic trail perfect for the family."
       }
     }
   },
@@ -46,7 +46,7 @@
     "modal": true/false
   },
   "errors": {
-    "login": [],
+    "login": ["Incorrect username/password combination"],
     "reviewForm": ["Rating must be provided"]
   },
   "session": {
