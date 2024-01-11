@@ -3,10 +3,10 @@
   * `splash`
 
 * `/login` 
-  * `Loginform`
+  * `LoginForm`
 
 * `/signup`
-  * `Signupform`
+  * `SignupForm`
 
 * `/feed`
   * `ReviewIndex`
