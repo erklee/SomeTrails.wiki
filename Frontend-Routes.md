@@ -40,9 +40,8 @@
 
 * `ratings/:ratingId`
   * `RatingShow`
-- Show the ratings
 
 * `ratings/:ratingId/edit`
   * `RatingForm`
-- Form for ratings
+
 
