@@ -2,7 +2,7 @@ Welcome to the SomeTrails wiki!
 
 # SomeTrails Design Documents
 
-* [[Feature List]]
+* [[Features List]]
 * [[Schema]]
 * [[Sample State]]
 * [[Backend routes]]
