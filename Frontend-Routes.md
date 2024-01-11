@@ -11,8 +11,6 @@
 * `/feed`
   * `ReviewIndex`
      * `ReviewIndexItem`
-  * `RatingIndex`
-     * `RatingIndexItem`
 
 * `/trails`
   * `TrailIndex`
