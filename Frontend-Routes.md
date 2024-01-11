@@ -3,10 +3,10 @@
   * `splash`
 
 * `/login` 
-  * `Sessionform`
+  * `Loginform`
 
 * `/signup`
-  * `Sessionform`
+  * `Signupform`
 
 * `/feed`
   * `ReviewIndex`
@@ -34,14 +34,5 @@
 
 * `reviews/:reviewId/edit`
   * `ReviewForm`
-
-* `ratings/new` 
-  * `RatingForm`
-
-* `ratings/:ratingId`
-  * `RatingShow`
-
-* `ratings/:ratingId/edit`
-  * `RatingForm`
 
 
