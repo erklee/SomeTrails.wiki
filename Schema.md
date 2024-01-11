@@ -50,3 +50,21 @@
 - `belongs_to :user`
 - `belongs_to :trail`
 
+## Schema: Ratings
+| Column Name | Data Type | Details                          |
+|-------------|-----------|----------------------------------|
+| id          | bigint    | not null, primary key            |
+| user_id     | bigint    | not null, indexed, foreign key  |
+| trail_id    | bigint    | not null, indexed, foreign key  |
+| rating      | integer   | not null                         |
+| created_at  | datetime  | not null                         |
+| updated_at  | datetime  | not null                         |
+
+### Foreign Keys:
+- `user_id` references `users`
+- `trail_id` references `trails`
+
+### Associations:
+- `belongs_to :user`
+- `belongs_to :trail`
+
