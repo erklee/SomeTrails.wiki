@@ -26,5 +26,5 @@ TheTrails is a clone of AllTrails that allow users to find details about hiking 
 - Users can search trails and other locations based on name or location
 - This feature will be available to all users, regardless of login status
 
-**7. Production ReadMe
+**7. Production ReadMe**
 -Have a readme detailing this project as well as code snippets and their functions.
