@@ -22,25 +22,25 @@
 ## ``trails``
 | Column Name | Data Type | Details                          |
 |-------------|-----------|----------------------------------|
-| id          | bigint    | not null, primary key            |
-| name        | string    | not null                         |
-| location    | string    | not null                         |
-| length      | float     | not null                         |
-| difficulty  | string    |                                  |
-| description | text      |                                  |
-| created_at  | datetime  | not null                         |
-| updated_at  | datetime  | not null                         |
+| `id`          | bigint    | not null, primary key            |
+| `name`        | string    | not null                         |
+| `location`    | string    | not null                         |
+| `length`      | float     | not null                         |
+| `difficulty`  | string    |                                  |
+| `description` | text      |                                  |
+| `created_at`  | datetime  | not null                         |
+| `updated_at`  | datetime  | not null                         |
 
 ## `reviews`
 | Column Name | Data Type | Details                          |
 |-------------|-----------|----------------------------------|
-| id          | bigint    | not null, primary key            |
-| user_id     | bigint    | not null, indexed, foreign key  |
-| trail_id    | bigint    | not null, indexed, foreign key  |
-| rating      | integer   | not null                         |
+| `id`          | bigint    | not null, primary key            |
+| `user_id`     | bigint    | not null, indexed, foreign key  |
+| `trail_id`   | bigint    | not null, indexed, foreign key  |
+| `rating`      | integer   | not null                         |
 | comment     | text      |                                  |
-| created_at  | datetime  | not null                         |
-| updated_at  | datetime  | not null                         |
+| `created_at`  | datetime  | not null                         |
+| `updated_at`  | datetime  | not null                         |
 
 ### Foreign Keys:
 - `user_id` references `users`
@@ -53,12 +53,12 @@
 ## ``ratings``
 | Column Name | Data Type | Details                          |
 |-------------|-----------|----------------------------------|
-| id          | bigint    | not null, primary key            |
-| user_id     | bigint    | not null, indexed, foreign key  |
-| trail_id    | bigint    | not null, indexed, foreign key  |
-| rating      | integer   | not null                         |
-| created_at  | datetime  | not null                         |
-| updated_at  | datetime  | not null                         |
+| `id`          | bigint    | not null, primary key            |
+| `user_id`     | bigint    | not null, indexed, foreign key  |
+| `trail_id`    | bigint    | not null, indexed, foreign key  |
+| `rating`      | integer   | not null                         |
+| `created_at`  | datetime  | not null                         |
+| `updated_at`  | datetime  | not null                         |
 
 ### Foreign Keys:
 - `user_id` references `users`
