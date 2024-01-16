@@ -19,12 +19,12 @@ TheTrails is a clone of AllTrails that allow users to find details about hiking 
 - This feature is available even without user login.
 - Users can get directions and trail outlines using Google Maps.
 
-**5. Review/Ratings**
+**5. Review/Ratings **
 - Logged in users can leave ratings and reviews of trails and location.
 
-**6. Search**
+**6. Search **
 - Users can search trails and other locations based on name or location
 - This feature will be available to all users, regardless of login status
 
-**7. Production ReadMe**
+**7. Production ReadMe **
 -Have a readme detailing this project as well as code snippets and their functions.
