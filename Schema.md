@@ -1,6 +1,6 @@
 # TheTrails Database Schema
 
-## Schema: Users
+## Schema: users
 | Column Name     | Data Type | Details                              |
 |-----------------|-----------|--------------------------------------|
 | id              | bigint    | not null, primary key                |
@@ -19,7 +19,7 @@
 ### Associations:
 - `has_many :reviews`
 
-## Schema: Trails
+## Schema: trails
 | Column Name | Data Type | Details                          |
 |-------------|-----------|----------------------------------|
 | id          | bigint    | not null, primary key            |
@@ -31,7 +31,7 @@
 | created_at  | datetime  | not null                         |
 | updated_at  | datetime  | not null                         |
 
-## Schema: Reviews
+## Schema: reviews
 | Column Name | Data Type | Details                          |
 |-------------|-----------|----------------------------------|
 | id          | bigint    | not null, primary key            |
@@ -50,7 +50,7 @@
 - `belongs_to :user`
 - `belongs_to :trail`
 
-## Schema: Ratings
+## ``Schema: ratings``
 | Column Name | Data Type | Details                          |
 |-------------|-----------|----------------------------------|
 | id          | bigint    | not null, primary key            |
